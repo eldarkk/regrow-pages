@@ -10,9 +10,9 @@
 <main>
 <p class="lang"><a href="privacy-ru.html">Русский</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Afterbloom: Breakup Recovery · effective 14 November 2026</p>
+<p class="meta">Afterbloom: Breakup Recovery · effective 29 November 2026</p>
 
-<p>Afterbloom is a no-contact tracker for people getting through a breakup. It is built so that the most personal things you write never leave your phone; the one exception is the optional “Talk” support chat, which needs a server to work and has its own section below. This policy explains what stays on your device, the little that is sent to service providers, and how to control it.</p>
+<p>Afterbloom is a no-contact tracker for people getting through a breakup. It is built so that the most personal things you write never leave your phone; the exceptions are the optional parts that need a server — the “Talk” support chat, the Community and “Write to us”. Each has its own section below, and nothing is sent until you use it. This policy explains what stays on your device, the little that is sent to service providers, and how to control it.</p>
 
 <h2>Who we are</h2>
 <p>Afterbloom is developed by Yeldar Kaldybayev, an individual developer based in Astana, Kazakhstan (“we”). Contact: <a href="mailto:eldarkk@gmail.com">eldarkk@gmail.com</a>.</p>
@@ -35,7 +35,7 @@
 <p>Payments are processed by Apple; we never see your payment details. To check whether Afterbloom Premium is active, the app uses RevenueCat, which receives an anonymous app user identifier and your App Store transaction information. No name or email is sent. The app also gives RevenueCat its Firebase app instance identifier, and RevenueCat sends subscription events (trial started, renewed, cancelled; no payment details) to Firebase Analytics, so we can see how the subscription works.</p>
 
 <h2>Support chat “Talk”</h2>
-<p>“Talk” in SOS is a text chat with an AI companion that helps you get through the urge to write to your ex. It is the only part of Afterbloom that cannot work on your phone alone. Nothing is sent until you open a conversation, and it uses two service providers:</p>
+<p>“Talk” in SOS is a text chat with an AI companion that helps you get through the urge to write to your ex. It cannot work on your phone alone. Nothing is sent until you open a conversation, and it uses two service providers:</p>
 <h3>Our server — Supabase (Frankfurt, Germany)</h3>
 <p>When you first open the chat, the app creates an anonymous account: a random identifier with no name, email or phone number. During a conversation the server receives your messages, the app language, the pronoun settings you chose in setup, your current day count and whether you are on a break, your time zone and which button started the conversation. Nothing else: your journal, letters, reasons and moods never go there.</p>
 <p>Conversations are kept only while they are running: they end after 30 minutes of silence and are deleted from the server no later than 24 hours after they started. What remains is a count of conversations per week (to apply the weekly limit) and technical logs without any message text: model name, token counts and timings. We don’t read conversations.</p>
@@ -46,6 +46,9 @@
 <h2>Community</h2>
 <p>The Community is optional: nothing is sent until you join it. It uses the same anonymous account and the same server as the chat (Supabase, Frankfurt). When you join, the server stores the nickname you chose, your pronoun setting and your growth status (for example “Grown strong”) — not your exact day count. When you publish, it stores the text you saw in the preview, its language, whether it answers the question of the day and the status at that moment. Supports store only which post you supported and the code of the ready phrase, if you added one. Your journal entries stay on the phone; a copy is sent only when you tap “Publish”, and letters, chat summaries and saved phrases can never be shared.</p>
 <p>Posts are visible, under your nickname, to other Community members who use the app in the same language. Before publishing, the text and new nicknames are checked by Anthropic’s Claude model (processed in the United States, not used for training) and may be reviewed by a person. Posts stay until you delete them; checked but unpublished texts are deleted within 30 minutes. Reports and hidden authors are stored without texts. You can delete a post at any time, leave the Community in Me, or use “Delete everything”, which removes all your Community data from the server. Rules: <a href="community.html">Community rules</a>.</p>
+
+<h2>Feedback (“Write to us”)</h2>
+<p>Nothing is sent until you send a message from <em>Me → Write to us</em>. Then our server (Supabase, Frankfurt) stores the message you wrote, its type, the app language and the app and iOS versions, under the same anonymous account as the chat — no name, no email. We read it, may answer, and the answer appears in the app. Messages are not checked by an AI; a message that sounds like a crisis opens the helplines on your phone. They are kept until you use <em>Me → Delete everything</em> or ask us to delete them.</p>
 
 <h2>Things that happen only when you choose</h2>
 <ul>
@@ -59,13 +62,13 @@
 <p>We process statistics and crash reports based on our legitimate interest: without them we wouldn’t know about bugs or what helps people. They contain no texts or names and are never used for advertising or tracking. You can object at any time — just email us. Purchase data is needed so the subscription you paid for works.</p>
 
 <h2>Where data is processed and how long it is kept</h2>
-<p>Google (Firebase) and RevenueCat may process data in the United States and other countries under their standard data protection terms, including the EU Standard Contractual Clauses. Firebase Analytics event data is kept for up to 14 months; Crashlytics reports for up to 90 days; RevenueCat keeps transaction records for as long as needed to provide and account for purchases. Our chat server runs on Supabase in Frankfurt (EU); Anthropic processes chat messages in the United States under its commercial terms, including the EU Standard Contractual Clauses. Conversations are deleted from our server within 24 hours; Anthropic normally deletes them within 30 days.</p>
+<p>Google (Firebase) and RevenueCat may process data in the United States and other countries under their standard data protection terms, including the EU Standard Contractual Clauses. Firebase Analytics event data is kept for up to 14 months; Crashlytics reports for up to 90 days; RevenueCat keeps transaction records for as long as needed to provide and account for purchases. Our server for the chat, the Community and feedback runs on Supabase in Frankfurt (EU); Anthropic processes chat messages in the United States under its commercial terms, including the EU Standard Contractual Clauses. Conversations are deleted from our server within 24 hours; Anthropic normally deletes them within 30 days.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
 <li>Stop statistics and crash reports, or delete what was already collected: email us. We have no accounts and don’t know who you are, so we’ll show you how to find your app instance identifier and delete the data linked to it.</li>
 <li>Delete everything on your phone: <em>Me → Delete everything</em>, or delete the app.</li>
-<li>Delete your chat data now: <em>Me → Delete everything</em> also removes the anonymous chat account and everything stored for it on our server. Without internet, the server deletes conversations on its own within 24 hours.</li>
+<li>Delete your data on our server now: <em>Me → Delete everything</em> also removes the anonymous account and everything stored for it: chat, Community posts and feedback messages. Without internet, the server deletes conversations on its own within 24 hours.</li>
 <li>Depending on where you live (for example in the EU, UK or California), you may have rights to access, correct, delete or object to processing of your data, and to complain to your local data protection authority.</li>
 </ul>
 
